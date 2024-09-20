@@ -32,30 +32,7 @@ A arquitetura do **CrazyAssistant** se baseia na integração entre diferentes t
 
 ### Diagrama de Fluxo:
 
-:::mermaid
-sequenceDiagram
-    participant main.py
-    participant config.json
-    participant SharePointReader
-    participant display_documents
-    participant manage_index
-    participant configure_chat_memory
-    participant setup_chat_engine
-    participant chat_loop
-
-    main.py->>config.json: Carrega configuração
-    main.py->>SharePointReader: Inicializa SharePointReader com config.json
-    SharePointReader->>main.py: Retorna documentos processados
-    main.py->>display_documents: Exibe documentos no terminal
-    main.py->>manage_index: Gerencia o índice com os documentos
-    manage_index->>main.py: Retorna índice (index.pkl)
-    main.py->>configure_chat_memory: Configura a memória do chat com o nome do usuário
-    configure_chat_memory->>main.py: Retorna memória configurada
-    main.py->>setup_chat_engine: Configura o motor de chat com o índice e memória
-    setup_chat_engine->>main.py: Retorna motor de chat configurado
-    main.py->>chat_loop: Inicia o loop de interação do chat
-    chat_loop->>main.py: Processa interações no chat
-:::
+![image](https://github.com/user-attachments/assets/92660505-2bb3-44bc-b150-23198b0c665d)
 ---
 
 ## Instalação e Configuração
